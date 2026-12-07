@@ -1,0 +1,13 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.idea/
+*.zip
+*.bak
+*.db
+data/revision.db
+data/cache/
+data/raw/
+eval/runs/

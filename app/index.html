@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trámites de vivienda · prototipo en revisión</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="pagina">
+
+  <header class="cabecera">
+    <h1>Trámites de vivienda</h1>
+    <p class="lema">Pregunta y mira qué dice la norma, con la cita al lado.</p>
+  </header>
+  <div class="losa" aria-hidden="true"></div>
+
+  <div id="banner" class="banner" role="alert" hidden></div>
+
+  <details class="antes" id="antes" open>
+    <summary>Antes de usar este prototipo</summary>
+    <p>Responde solo con lo que encuentra en la Ley 187/2026 de la Vivienda y sus decretos, y en la Ley 175 del Notariado con sus resoluciones (estas últimas, en parte).
+       No es asesoría legal y puede equivocarse.</p>
+    <p>Guardamos las preguntas y las valoraciones para revisarlas, y para generar la respuesta el texto de tu pregunta se envía a servicios externos de inteligencia artificial. No escribas tu carné, tu dirección ni tu teléfono.</p>
+  </details>
+
+  <div class="consulta">
+    <div id="sesion" class="sesion">
+      <label for="codigo">Código de acceso</label>
+      <input id="codigo" type="password" autocomplete="off" maxlength="200">
+    </div>
+    <p id="sesion-ok" class="sesion-ok" hidden>Código aceptado. <button type="button" id="cambiar" class="enlace">Cambiar</button></p>
+
+    <label for="pregunta" class="grande">¿Qué quieres saber?</label>
+    <textarea id="pregunta" rows="4" maxlength="800" placeholder="Escríbelo como se lo preguntarías a alguien: «Quiero separar la casa para mi hijo, ¿qué necesito?»"></textarea>
+    <div class="acciones">
+      <span id="contador" class="peq">0 de 800</span>
+      <button id="enviar" type="button" class="principal">Consultar las normas</button>
+    </div>
+
+    <div class="ejemplos">
+      <p class="peq">Para probar:</p>
+      <button type="button" class="ej">¿Qué necesito para hacer el desglose de mi casa?</button>
+      <button type="button" class="ej">¿Cuánto cobra el notario por la escritura de división?</button>
+      <button type="button" class="ej">La web de mi municipio habla de la Ley 65 de 1988, ¿sigue valiendo?</button>
+    </div>
+    <p id="estado" class="estado" role="status" aria-live="polite"></p>
+  </div>
+
+  <section id="resultado" aria-live="polite"></section>
+
+  <footer class="pie">
+    <p>Lo que aparece como «lo que dice la norma» lleva una cita textual que el sistema comprueba contra el texto de la Gaceta Oficial. Lo que no puede comprobar, no lo muestra como norma.</p>
+    <p><a href="#" id="exportar">Exportar respuestas y valoraciones (administrador)</a></p>
+  </footer>
+</div>
+<script src="/app.js" defer></script>
+</body>
+</html>

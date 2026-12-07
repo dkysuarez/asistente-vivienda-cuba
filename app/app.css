@@ -1,0 +1,119 @@
+/* Paleta tomada de la cal de las paredes, las persianas y los mosaicos de las casas cubanas. Sin fuentes ni recursos externos: carga rápido con poca conexión. */
+:root {
+  --cal: #e7ebe3;        /* pared encalada */
+  --hoja: #fbfcf9;       /* papel de la respuesta */
+  --tinta: #17292a;
+  --suave: #4f605d;
+  --linea: #b7c2b6;
+  --persiana: #1d6a55;   /* verde de persiana: acción */
+  --sobre-persiana: #ffffff;
+  --ocre: #a46f14;       /* citas y avisos */
+  --ladrillo: #a2382b;   /* peligro */
+  --fondo-aviso: #f2ecd9;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --cal:#0f1f1e; --hoja:#152826; --tinta:#e3eae2; --suave:#a3b4ae; --linea:#2e4541; --persiana:#6dc5a2; --sobre-persiana:#0c1d1a;
+          --ocre:#e3b24b; --ladrillo:#ff9585; --fondo-aviso:#232a1f; color-scheme: dark; }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cal); color: var(--tinta); font: 1rem/1.55 var(--sans); }
+.pagina { max-width: 46rem; margin: 0 auto; padding: 0 1rem 4rem; }
+
+/* cabecera y franja de mosaico hidráulico */
+.cabecera { padding: 1.6rem 0 1rem; }
+h1 { margin: 0; font-size: clamp(1.75rem, 6vw, 2.5rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.025em; }
+.lema { margin: .45rem 0 0; font: 1.08rem/1.4 var(--serif); color: var(--suave); }
+.losa { height: 22px; margin: 0 -1rem 1.2rem; border-block: 1px solid var(--linea);
+  background:
+    radial-gradient(circle at 50% 50%, var(--hoja) 0 3px, transparent 3.5px),
+    conic-gradient(from 45deg at 50% 50%, var(--persiana) 0 25%, var(--ocre) 0 50%, var(--persiana) 0 75%, var(--ocre) 0);
+  background-size: 22px 22px; opacity: .9; }
+@media (min-width: 46rem) { .losa { margin-inline: 0; } }
+
+.banner { margin: 0 0 1rem; padding: .7rem .9rem; border: 1.5px solid var(--ladrillo); border-radius: 3px; background: var(--hoja); font-weight: 600; }
+.banner.info { border-color: var(--ocre); }
+
+.antes { margin: 0 0 1.4rem; padding: .7rem 1rem; background: var(--fondo-aviso); border-left: 5px solid var(--ocre); border-radius: 0 3px 3px 0; font-size: .96rem; }
+.antes summary { cursor: pointer; font-weight: 700; }
+.antes p { margin: .55rem 0 0; }
+
+/* formulario */
+label { display: block; font-weight: 650; margin: 0 0 .3rem; }
+label.grande { font-size: 1.2rem; margin-top: .4rem; }
+input, textarea { width: 100%; font: inherit; color: var(--tinta); background: var(--hoja); border: 1.5px solid var(--linea); border-radius: 3px; padding: .65rem .75rem; }
+textarea { min-height: 7.5rem; font-size: 1.06rem; line-height: 1.5; resize: vertical; }
+input:focus-visible, textarea:focus-visible, button:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--persiana); outline-offset: 2px; }
+.sesion { margin-bottom: 1.1rem; max-width: 22rem; }
+.sesion-ok { margin: 0 0 1rem; color: var(--suave); font-size: .92rem; }
+.acciones { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: .55rem; }
+.peq { color: var(--suave); font-size: .86rem; margin: 0; }
+button { font: inherit; cursor: pointer; }
+.principal { min-height: 2.9rem; padding: .55rem 1.35rem; border: 0; border-radius: 3px; background: var(--persiana); color: var(--sobre-persiana); font-weight: 700; }
+.principal:hover { filter: brightness(1.08); } .principal:active { transform: translateY(1px); }
+.principal:disabled { opacity: .55; cursor: progress; }
+.enlace { background: none; border: 0; padding: 0; color: var(--persiana); text-decoration: underline; font-size: inherit; }
+.ejemplos { margin-top: 1rem; }
+.ej { display: block; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--linea); padding: .6rem 0; color: var(--tinta); font-size: .97rem; }
+.ej:last-of-type { border-bottom: 1px solid var(--linea); }
+.ej:hover { color: var(--persiana); }
+.estado { min-height: 1.4rem; margin: .8rem 0 0; color: var(--suave); }
+.estado.error { color: var(--ladrillo); font-weight: 650; }
+
+/* la respuesta, como una hoja con notas al margen */
+.hoja { margin: 1.4rem 0 0; background: var(--hoja); border: 1px solid var(--linea); border-radius: 2px; }
+.hoja-cab { display: flex; gap: 1rem; align-items: flex-start; justify-content: space-between; padding: 1rem 1.1rem; border-bottom: 1px solid var(--linea); }
+.eco { margin: 0; font: 1.04rem/1.45 var(--serif); }
+.sello { flex: none; max-width: 11.5rem; padding: .25rem .6rem; border: 2px solid currentColor; border-radius: 2px; font-size: .84rem; font-weight: 700; line-height: 1.25; text-align: center; }
+.s-ok { color: var(--persiana); } .s-parcial { color: var(--ocre); } .s-sin_base, .s-fuera_de_alcance { color: var(--suave); }
+.bloque { padding: 0 1.1rem; }
+.bloque h2 { margin: 1.15rem 0 .2rem; font-size: 1.02rem; font-weight: 750; }
+.humano { margin: 1rem 1.1rem 0; padding: .8rem 1rem; border-left: 5px solid var(--persiana); background: var(--cal); border-radius: 0 3px 3px 0; }
+.vigencia { margin: 1rem 1.1rem 0; padding: .7rem 1rem; border: 1.5px solid var(--ocre); border-radius: 3px; }
+.hallazgo { display: grid; grid-template-columns: 10.5rem 1fr; gap: .25rem 1.4rem; padding: .85rem 0; border-top: 1px dotted var(--linea); }
+.hallazgo:first-of-type { border-top: 0; }
+.margen { text-align: right; font-size: .8rem; line-height: 1.35; color: var(--suave); }
+.margen strong { display: block; color: var(--tinta); font-weight: 650; }
+.margen .ok::before { content: "✓ "; color: var(--persiana); font-weight: 700; }
+.num { display: block; margin-bottom: .15rem; font: 700 1.5rem/1 var(--serif); color: var(--persiana); }
+.dice { margin: 0; font-weight: 600; }
+.cita { margin: .45rem 0 0; padding-left: .85rem; border-left: 3px solid var(--ocre); font: 1.01rem/1.55 var(--serif); }
+.bloque ul { margin: .3rem 0 0; padding-left: 1.2rem; } .bloque li { margin: .25rem 0; }
+.falta { margin: 1.2rem 1.1rem 0; padding: .8rem 1rem; border: 1.5px dashed var(--ocre); border-radius: 2px; }
+.falta h2 { margin: 0 0 .2rem; font-size: 1.02rem; font-weight: 750; }
+.falta ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+.resumen { margin: 1.2rem 1.1rem 0; font-size: .95rem; color: var(--suave); }
+.resumen strong { color: var(--tinta); }
+.hoja-pie { margin: 1.1rem 0 0; padding: .8rem 1.1rem; border-top: 1px solid var(--linea); font-size: .82rem; color: var(--suave); }
+
+@media (max-width: 40rem) {
+  .hoja-cab { flex-direction: column-reverse; gap: .7rem; }
+  .sello { max-width: none; align-self: flex-start; }
+  .hallazgo { grid-template-columns: 1fr; }
+  .margen { text-align: left; order: -1; }
+  .margen strong { display: inline; margin-right: .4rem; }
+  .num { display: inline; margin: 0 .4rem 0 0; font-size: 1.15rem; }
+}
+
+/* valoración del revisor */
+.valoracion { margin: 1rem 0 0; padding: 1rem 1.1rem; background: var(--hoja); border: 1px solid var(--linea); border-radius: 2px; }
+.valoracion fieldset { border: 0; margin: 0; padding: 0; }
+.valoracion legend { padding: 0; font-weight: 750; font-size: 1.02rem; }
+.opciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem; margin: .65rem 0; }
+.opcion { position: relative; }
+.opcion input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.opcion span { display: block; padding: .55rem .6rem; text-align: center; border: 1.5px solid var(--linea); border-radius: 3px; font-weight: 600; font-size: .94rem; }
+.opcion input:checked + span { border-color: var(--persiana); background: var(--persiana); color: var(--sobre-persiana); }
+.opcion.mala input:checked + span { border-color: var(--ladrillo); background: var(--ladrillo); color: #fff; }
+.opcion input:focus-visible + span { outline: 3px solid var(--persiana); outline-offset: 2px; }
+.valoracion textarea { min-height: 5rem; font-size: 1rem; }
+.valoracion input[type="text"] { margin-top: .5rem; }
+.valoracion .acciones { margin-top: .7rem; }
+.ok-msg { color: var(--persiana); font-weight: 700; } .error-msg { color: var(--ladrillo); font-weight: 650; }
+
+.pie { margin-top: 2.4rem; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: .86rem; color: var(--suave); }
+.pie p { margin: .4rem 0; } .pie a { color: var(--suave); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

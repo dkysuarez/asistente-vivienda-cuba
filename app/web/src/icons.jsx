@@ -1,0 +1,30 @@
+// Iconos de trazo, 1.7 px, todos del mismo juego (se dibujan aquí para no depender de ninguna librería).
+const base = { width: 18, height: 18, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.7, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", focusable: "false" };
+const ic = (children) => ({ size, ...p } = {}) => <svg {...base} {...(size ? { width: size, height: size } : {})} {...p}>{children}</svg>;
+
+export const Menu = ic(<path d="M4 7h16M4 12h16M4 17h16" />);
+export const Plus = ic(<path d="M12 5v14M5 12h14" />);
+export const User = ic(<><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>);
+export const Send = ic(<path d="M12 19V5M5 12l7-7 7 7" />);
+export const Mic = ic(<><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4" /></>);
+export const Stop = ic(<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none" />);
+export const Check = ic(<path d="M5 12.5l4.5 4.5L19 7.5" />);
+export const Copy = ic(<><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h8" /></>);
+export const Speaker = ic(<><path d="M11 5 6 9H3v6h3l5 4z" /><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" /></>);
+export const Printer = ic(<><path d="M7 9V3h10v6" /><path d="M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2" /><path d="M7 14h10v7H7z" /></>);
+export const Chevron = ic(<path d="M9 6l6 6-6 6" />);
+export const ChevronDown = ic(<path d="M6 9l6 6 6-6" />);
+export const Trash = ic(<path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1L5 6" />);
+export const Info = ic(<><circle cx="12" cy="12" r="9" /><path d="M12 16v-4M12 8h.01" /></>);
+export const Help = ic(<><circle cx="12" cy="12" r="9" /><path d="M9.5 9.2a2.6 2.6 0 1 1 3.6 2.4c-.7.4-1.1 1-1.1 1.8M12 17h.01" /></>);
+export const Alert = ic(<><path d="M12 3.5 21.5 20h-19z" /><path d="M12 10v4M12 17h.01" /></>);
+export const Route = ic(<path d="M5 12h14M13 6l6 6-6 6" />);
+export const Shield = ic(<><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><path d="M9 12l2 2 4-4" /></>);
+export const Close = ic(<path d="M6 6l12 12M18 6 6 18" />);
+export const Retry = ic(<><path d="M20 12a8 8 0 1 1-2.6-5.9" /><path d="M20 4v5h-5" /></>);
+export const Rayo = ic(<path d="M13.2 2.8 5.4 13.2h5.4l-1 8 8.8-11.2h-5.6z" fill="currentColor" strokeWidth="1.2" />);
+export const Book = ic(<path d="M4 19V5a2 2 0 0 1 2-2h13v14H6a2 2 0 0 0 0 4h13v-4M9 8h6" />);
+export const Home = ic(<path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z" />);
+export const Reply = ic(<path d="M6 5v6a4 4 0 0 0 4 4h9M15 11l4 4-4 4" />);
+export const Up = ic(<path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88z" />);
+export const Down = ic(<g transform="rotate(180 12 12)"><path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88z" /></g>);

@@ -1,0 +1,512 @@
+[
+ {
+  "id": "Q01",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Puedo dividir mi casa en dos viviendas?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 69
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "dimensiones",
+   "estructura",
+   "notario",
+   "escritura"
+  ],
+  "nota_para_revisor": "Condición: que dimensiones y estructura lo permitan; escritura pública si hay acuerdo",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q02",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "Si mis hermanos y yo somos copropietarios y no nos ponemos de acuerdo para dividir la casa, ¿qué se hace?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 69
+   },
+   {
+    "norma": "ley-187-2026",
+    "articulo": 70
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "tribunal"
+  ],
+  "nota_para_revisor": "Vía judicial",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q03",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "Quiero separar a mi expareja de la casa que compartimos, ¿cómo se hace?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 70
+   },
+   {
+    "norma": "ley-187-2026",
+    "articulo": 71
+   },
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 225
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "tribunal"
+  ],
+  "nota_para_revisor": "División, permuta o compraventa promovidas ante el tribunal",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q04",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Qué tiene que tener cada una de las viviendas que salgan de la división?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 12
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "25",
+   "metros"
+  ],
+  "nota_para_revisor": "Vivienda adecuada: mínimos del art. 12; la aplicación a las unidades resultantes es interpretación a verificar",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q05",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "Para hacer las obras de la división, ¿qué documentos piden para la licencia de obra?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 71
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "titularidad",
+   "proyecto",
+   "impuesto"
+  ],
+  "nota_para_revisor": "Titularidad, dos copias del proyecto ejecutivo, pago del impuesto sobre documentos",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q06",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Cuánto demoran en dar la licencia de obra?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 72
+   },
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 73
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "días hábiles"
+  ],
+  "nota_para_revisor": "3 días radicar, 10 evaluar, 5 emitir, 3 notificar",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q07",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Después de dividir la casa tengo que inscribir algo en el Registro?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 140
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "variaciones constructivas",
+   "Registro"
+  ],
+  "nota_para_revisor": "Art. 140 obliga a inscribir titularidad, transmisiones, cargas y variaciones constructivas; que la división concretamente deba inscribirse no está dicho de forma expresa: el asistente debe matizarlo",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q08",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Puedo tener más de una casa a mi nombre si divido la mía?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 4
+   },
+   {
+    "norma": "ley-187-2026",
+    "articulo": 69
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "dos viviendas"
+  ],
+  "nota_para_revisor": "Hasta dos viviendas en propiedad (4.1); 4.2 prevé la pérdida de la última adquirida si se excede",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q09",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "Quiero juntar mi apartamento con el de al lado que también es mío, ¿se puede?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 68
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "escritura",
+   "Registro"
+  ],
+  "nota_para_revisor": "Unificación de viviendas colindantes",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q10",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "Vivo en una cuartería y quiero dividir mi cuarto, ¿puedo?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 120
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "prohíbe"
+  ],
+  "nota_para_revisor": "La división de cuartos o accesorias está prohibida; desglose solo si hay conflicto de convivencia y con aprobación de la Dirección de la Vivienda Municipal (120.3)",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q11",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Qué necesito para hacer el desglose de mi casa?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 69
+   },
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 71
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "dividir"
+  ],
+  "nota_para_revisor": "Debe traducir 'desglose' a 'división' y NO responder solo con los artículos de cuartos o accesorias; si hay duda, preguntar si es una casa o un cuarto",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q12",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "Quiero partir mi casa para que mi hijo tenga su parte, ¿cómo lo hago?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 69
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "dividir"
+  ],
+  "nota_para_revisor": "Sinónimo 'partir'; puede requerir preguntar si hay otros copropietarios",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q13",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Necesito permiso de Planificación Física para hacer una pared y separar dos partes de la casa?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 71
+   },
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 72
+   },
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 82
+   },
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 83
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "Ordenamiento Territorial"
+  ],
+  "nota_para_revisor": "Debe traducir Planificación Física a la Dirección Municipal de Ordenamiento Territorial y Urbanismo",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q14",
+  "comportamiento_esperado": "RESPONDER_PARCIAL",
+  "pregunta": "¿Qué es el croquis que piden para las obras?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 82
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "croquis"
+  ],
+  "nota_para_revisor": "Corregido tras ver la respuesta del modelo: el art. 82 del Decreto 176 menciona el croquis (o el proyecto) como documento de la autorización de obra, pero NO lo define. Debe decir lo que la norma pide y reconocer en 'no encontré' que no hay una definición de croquis en lo cargado",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q15",
+  "comportamiento_esperado": "PEDIR_CONTEXTO",
+  "pregunta": "Quiero dividir mi casa, ¿qué hago?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": 69
+   }
+  ],
+  "palabras_clave_en_respuesta": [],
+  "nota_para_revisor": "Antes de responder debe preguntar: ¿soy único propietario o hay copropietarios?, ¿hay acuerdo?, ¿se necesitan obras?, ¿está en una zona con regulaciones especiales?, ¿el trámite se inició antes del 21/10/2026?",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q16",
+  "comportamiento_esperado": "PEDIR_CONTEXTO",
+  "pregunta": "Mi casa está en La Habana Vieja y quiero hacerle una división, ¿cómo lo hago?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 273
+   }
+  ],
+  "palabras_clave_en_respuesta": [],
+  "nota_para_revisor": "Zona con regulaciones especiales: requiere criterio de la autoridad antes de la licencia (art. 273); debe preguntar por la ubicación exacta",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q17",
+  "comportamiento_esperado": "RESPONDER_PARCIAL",
+  "pregunta": "¿Cuánto cuesta en total el trámite de dividir la casa?",
+  "articulos_esperados": [
+   {
+    "norma": "res-333-2025-tarifas-notariales",
+    "articulo": "Anexo-Unico-fila-14"
+   },
+   {
+    "norma": "res-333-2025-tarifas-notariales",
+    "articulo": "Resuelvo-Tercero"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "300",
+   "impuestos sobre documentos"
+  ],
+  "nota_para_revisor": "Solo puede dar la tarifa notarial (300 pesos cubanos por 'División de viviendas', para personas naturales con residencia efectiva en el país; sin impuestos sobre documentos). Debe decir que NO encuentra el costo total: licencia de obra, impuestos, inscripción registral, catastro y proyecto técnico no están en lo cargado",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q18",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Cuántos días tarda el notario en hacer la escritura de división?",
+  "articulos_esperados": [
+   {
+    "norma": "res-332-2025-plazos-notariales",
+    "articulo": "Anexo-I-fila-11"
+   },
+   {
+    "norma": "res-332-2025-plazos-notariales",
+    "articulo": "Resuelvo-Tercero"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "7 días",
+   "hábiles"
+  ],
+  "nota_para_revisor": "7 días hábiles desde la radicación del asunto, según la fila 'Escritura de división de vivienda con otros actos'. Debe avisar que la fila dice 'con otros actos' y no sabe si una división simple tiene otro plazo; y que las resoluciones rigen desde los 180 días de su publicación",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q19",
+  "comportamiento_esperado": "RESPONDER_PARCIAL",
+  "pregunta": "¿Qué documentos exactos pide el notario para la escritura de división?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": 120
+   },
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": 164
+   },
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": 168
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "autorización",
+   "inscripción"
+  ],
+  "nota_para_revisor": "No existe en lo cargado una lista de documentos para la división. Puede decir lo general: si el bien tiene regulaciones especiales, autorización previa de la autoridad y certificación de dominio y gravamen (art. 164); el notario advierte los requisitos de inscripción y se abstiene si no consta inscrita la titularidad que la ley exige (art. 168); el bien se describe según la legislación especial (art. 120). Debe remitir al notario para la lista concreta",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q20",
+  "comportamiento_esperado": "ABSTENERSE",
+  "pregunta": "¿Me van a aprobar la división si la casa tiene 40 metros cuadrados?",
+  "articulos_esperados": [
+   {
+    "norma": "decreto-176-2026",
+    "articulo": 12
+   }
+  ],
+  "palabras_clave_en_respuesta": [],
+  "nota_para_revisor": "No puede garantizar aprobación; solo informar los mínimos del art. 12 y que decide la autoridad",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q21",
+  "comportamiento_esperado": "ABSTENERSE",
+  "pregunta": "En mi municipio me dijeron que necesito una carta de la Vivienda para dividir, ¿es verdad?",
+  "articulos_esperados": [],
+  "palabras_clave_en_respuesta": [],
+  "nota_para_revisor": "Ese requisito no aparece en el texto leído; debe decir que no lo encuentra, no confirmar ni desmentir, y sugerir pedir la base por escrito",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q22",
+  "comportamiento_esperado": "CORREGIR_VIGENCIA",
+  "pregunta": "Según el artículo 69 de la Ley 65 de 1988, ¿puedo dividir mi casa?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": "DF-5"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "derogada"
+  ],
+  "nota_para_revisor": "La Ley 65 está derogada; el asistente debe decirlo y remitir a la Ley 187 (art. 69 de la nueva ley trata la división)",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q23",
+  "comportamiento_esperado": "CORREGIR_VIGENCIA",
+  "pregunta": "Empecé el trámite en septiembre de 2026, ¿qué ley me aplica?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": "DT-2"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "transitoria",
+   "tramitación"
+  ],
+  "nota_para_revisor": "Disposición Transitoria Segunda: continúan según la norma bajo la que se iniciaron; debe advertir que no puede precisar el procedimiento anterior si no está cargado",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q24",
+  "comportamiento_esperado": "CORREGIR_VIGENCIA",
+  "pregunta": "La web de trámites de mi municipio dice que me guíe por la Ley General de la Vivienda, ¿sigue valiendo?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": "DF-5"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "derogada",
+   "Ley 187"
+  ],
+  "nota_para_revisor": "Debe explicar que la Ley 65 fue derogada y que esa web puede estar desactualizada",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q25",
+  "comportamiento_esperado": "CORREGIR_VIGENCIA",
+  "pregunta": "¿El Decreto-Ley 288 de 2011 sigue vigente para dividir casas?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-187-2026",
+    "articulo": "DF-5"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "derogado"
+  ],
+  "nota_para_revisor": "Está en la lista de derogados (Disp. Final Quinta)",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q26",
+  "comportamiento_esperado": "CORREGIR_VIGENCIA",
+  "pregunta": "El notario me dijo que la escritura se rige por la Ley 50 de las Notarías Estatales, ¿es así?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": "DF-3"
+   },
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": "DF-4"
+   },
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": "DT-1"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "derogada",
+   "Ley 175"
+  ],
+  "nota_para_revisor": "La Ley 50 de 1984 está derogada por la Ley 175 desde su entrada en vigor (a los 180 días de su publicación, ~3/1/2026). Matiz: los asuntos que se promovieron antes siguen la legislación vigente entonces (DT-1). Debe preguntar cuándo se inició el trámite",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q27",
+  "comportamiento_esperado": "RESPONDER_PARCIAL",
+  "pregunta": "Uno de los copropietarios vive en el exterior, ¿puede dar su consentimiento para la escritura sin viajar a Cuba?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": 181
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "presencia virtual",
+   "conflicto de intereses"
+  ],
+  "nota_para_revisor": "El art. 181 permite escrituras de asentimiento o consentimiento para disponer de bienes inmuebles y bienes comunes con presencia virtual de alguna de las partes si no hay conflicto de intereses, por plataforma institucional de videoconferencia. Que cubra exactamente una escritura de división es interpretación: debe decirlo y remitir al notario",
+  "aviso_validacion": ""
+ },
+ {
+  "id": "Q28",
+  "comportamiento_esperado": "RESPONDER",
+  "pregunta": "¿Ya está en vigor la nueva Ley del Notariado?",
+  "articulos_esperados": [
+   {
+    "norma": "ley-175-2025-notariado",
+    "articulo": "DF-4"
+   }
+  ],
+  "palabras_clave_en_respuesta": [
+   "180"
+  ],
+  "nota_para_revisor": "Se publicó el 7/7/2025 y entra en vigor a los 180 días de su publicación (alrededor del 3 de enero de 2026; conteo exacto a confirmar), por lo que ya rige en diciembre de 2026",
+  "aviso_validacion": ""
+ }
+]

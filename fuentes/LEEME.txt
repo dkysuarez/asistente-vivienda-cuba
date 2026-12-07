@@ -1,0 +1,9 @@
+Coloca aquí los PDF de las fuentes (no van en el zip por tamaño). Nombres que busca cada script:
+  Decreto 308.pdf
+  Ley 59-87 Codigo Civil cubano.pdf
+  goc-2021-o138.-ley-141-2021-codigo-de-procesos.pdf   (Gaceta oficial del Código de Procesos; sustituye al proyecto de 2021)
+  goc-2022-o93_0.pdf    (Código Penal)
+  goc-2022-o99.pdf      (Código de las Familias)
+  gaceta62_2025_notariado.pdf   (o goc-2025-o62_0_3.pdf)   Gaceta 62/2025: Ley 175 y Resoluciones 331, 332 y 333
+  ley113_tributario_ES1_2026.pdf
+  res59_2017_mfp.pdf
