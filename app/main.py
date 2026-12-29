@@ -1,4 +1,4 @@
-"""Prototipo web PRIVADO para revisión legal.
+"""Prototipo web para revisión legal.
 
 Arranque (desde la raíz del proyecto, con el entorno activado):
     uvicorn app.main:app --host 127.0.0.1 --port 8000
